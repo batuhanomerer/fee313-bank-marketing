@@ -88,4 +88,4 @@ The notebook generates the following evidence in `audit/`.
 - scikit-learn documentation on [data leakage](https://scikit-learn.org/stable/common_pitfalls.html) and [average precision](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html).
 - PyTorch documentation for [BCEWithLogitsLoss](https://docs.pytorch.org/docs/stable/generated/torch.nn.BCEWithLogitsLoss.html).
 
-OpenAI Codex was utilized during the process of checking and retrieving the results.
+OpenAI Codex was utilized during the process of checking the results.
